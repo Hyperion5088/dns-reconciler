@@ -73,3 +73,5 @@ If the record is already correct, no Cloudflare update is sent.
 ## Notes
 
 For Cloudflare proxied records, this integration compares against the Cloudflare API record content, not public DNS resolution. This avoids false mismatches caused by Cloudflare edge IPs.
+
+Brand artwork is packaged in `custom_components/dns_reconciler/brand/` for Home Assistant 2026.3 and newer: normal/dark PNG icons at 256px and 512px. Vector source: `assets/icon.svg`. No public brands submission is needed for these local integration icons.
